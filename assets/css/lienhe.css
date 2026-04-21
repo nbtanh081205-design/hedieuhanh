@@ -1,0 +1,159 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+.container {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.contact-banner {
+  width: 100%;
+  overflow: hidden;
+}
+
+.contact-banner .banner-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  min-height: 200px;
+  background-color: #ddd;
+  margin-top: 80px;
+}
+
+.section-header {
+  text-align: center;
+  margin: 40px 0;
+}
+
+.section-header .title {
+  font-size: 24px;
+  font-weight: bold;
+  text-transform: lowercase;
+  margin-bottom: 10px;
+}
+
+.section-header .title::first-letter {
+  text-transform: uppercase;
+}
+
+.section-header .subtitle {
+  font-size: 14px;
+  text-transform: uppercase;
+  color: #333;
+  margin: 0;
+}
+
+.contact-form {
+  max-width: 900px;
+  margin: 0 auto 60px auto;
+}
+
+.form-row {
+  display: flex;
+  margin-bottom: 15px;
+  align-items: flex-start;
+}
+
+.form-label {
+  width: 20%;
+  padding-top: 10px;
+  font-weight: bold;
+  font-size: 14px;
+  color: #333;
+}
+
+.form-input {
+  width: 80%;
+}
+
+.required {
+  color: #333;
+}
+
+.form-input input,
+.form-input select,
+.form-input textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  background-color: #dcdcdc;
+  font-size: 14px;
+  outline: none;
+  color: #555;
+}
+
+.form-input input:focus,
+.form-input select:focus,
+.form-input textarea:focus {
+  background-color: #fff;
+  border-color: #999;
+}
+
+.input-dual {
+  display: flex;
+  gap: 20px;
+}
+
+.input-dual input {
+  width: 50%;
+}
+
+.form-submit {
+  text-align: center;
+  margin-top: 20px;
+  margin-left: 180px;
+}
+
+.form-submit button {
+  background-color: #000;
+  color: #fff;
+  border: none;
+  padding: 10px 30px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.3s;
+}
+
+.form-submit button:hover {
+  background-color: #333;
+}
+
+@media (max-width: 768px) {
+  .form-row {
+    flex-direction: column;
+  }
+
+  .form-label {
+    width: 100%;
+    margin-bottom: 5px;
+    padding-top: 0;
+  }
+
+  .form-input {
+    width: 100%;
+  }
+
+  .input-dual {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .input-dual input {
+    width: 100%;
+  }
+
+  .section-header .title {
+    font-size: 20px;
+  }
+
+  .section-header .subtitle {
+    font-size: 12px;
+    padding: 0 10px;
+  }
+}
